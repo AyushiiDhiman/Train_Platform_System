@@ -113,7 +113,9 @@ T1 09:00 11:00 1
 T2 09:30 12:00 2
 T3 11:00 13:00 1
 ```
-AYUSHI DHIMAN -> Allocation & Outpul Module
-AVNEET KAUR DHILLON -> Sorting Module
-STAVYA DHYANI-> Input and Data Module
-VANSHIKA AGARWAL-> Priority Queue Module
+| 👤 Team Member Name        | 🧩 Module / Responsibility            |
+|---------------------------|--------------------------------------|
+| AYUSHI DHIMAN             | Allocation & Output Module           |
+| AVNEET KAUR DHILLON       | Sorting Module                       |
+| STAVYA DHYANI             | Input and Data Module                |
+| VANSHIKA AGARWAL          | Priority Queue Module                |
