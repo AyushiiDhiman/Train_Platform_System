@@ -1,6 +1,6 @@
 # Train Platform Scheduling System (C++)
 
-A modular C++ system for allocating railway platforms using a **greedy algorithm** backed by a **min-heap priority queue**. Each responsibility is cleanly separated into its own module with a dedicated header + source file.
+A modular C++ system for allocating railway platforms using a **greedy approach** backed by a **min-heap priority queue**. Each responsibility is cleanly separated into its own module with a dedicated header + source file.
 
 ---
 
@@ -82,7 +82,7 @@ train_system.exe
 
 ## 🔬 Algorithm
 
-The core **greedy algorithm** (Module 7):
+The core **greedy approach** (Module 7):
 
 1. Sort trains by arrival time (Module 4).
 2. For each train, peek at the platform whose train departs earliest (Module 5 min-heap).
@@ -113,3 +113,7 @@ T1 09:00 11:00 1
 T2 09:30 12:00 2
 T3 11:00 13:00 1
 ```
+AYUSHI DHIMAN -> Allocation & Outpul Module
+AVNEET KAUR DHILLON -> Sorting Module
+STAVYA DHYANI-> Input and Data Module
+VANSHIKA AGARWAL-> Priority Queue Module
