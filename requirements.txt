@@ -1,0 +1,22 @@
+# Train Platform Scheduling System — Python dependencies
+#
+# All dependencies are part of the Python standard library.
+# No third-party packages are required.
+#
+# Runtime requirements:
+#   - Python >= 3.8
+#   - tkinter  (included in standard CPython builds)
+#              On some Linux distros it must be installed separately:
+#              Ubuntu/Debian : sudo apt install python3-tk
+#              Fedora/RHEL   : sudo dnf install python3-tkinter
+#              Arch          : sudo pacman -S tk
+#
+# C++ backend build requirements (one-time, per machine):
+#   - g++ with C++17 support (GCC >= 7 recommended)
+#              Windows  : MinGW-w64  https://www.mingw-w64.org/
+#              macOS    : Xcode Command Line Tools  (xcode-select --install)
+#              Linux    : sudo apt install g++   /   sudo dnf install gcc-c++
+#
+# Build command:
+#   Windows  : g++ -std=c++17 -O2 -o train_system.exe main.cpp time_utils.cpp file_handler.cpp input_module.cpp sorting_module.cpp priority_queue_module.cpp platform_manager.cpp allocation_module.cpp output_module.cpp query_module.cpp delay_module.cpp reallocation_module.cpp add_train_module.cpp
+#   Linux/macOS : make
